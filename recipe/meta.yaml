@@ -3,7 +3,7 @@
 
 package:
   name: r-dalextra
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9ecd11139204f0ca575faaa0c4539d65e21f4c1c3335edcfc663d24038ad4a35
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
